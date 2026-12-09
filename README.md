@@ -1,6 +1,6 @@
 ## Hi there 👋
 # 💫 About me :
-Hi, I'm Karthik 👋<br><br>Aspiring Full-Stack Developer with a strong foundation in Data Structures, Algorithms, and modern Web Development. Passionate about building scalable web applications, solving real-world problems, and continuously learning emerging technologies in software engineering and Artificial Intelligence.<br><br>🚀 Technical Skills<br>Programming Languages : C, C++, Javascript<br>Frontend Development : React.js, HTML5, CSS3 <br>Backend Development : Node.js, Express.js<br>Databases : PostgreSQL<br>Core concepts : Git & Github, Data Structures & Algorithms, Object-Oriented Programming, Web Application Development
+Hi, I'm Karthik 👋<br><br>Aspiring Full-Stack Developer with a strong foundation in Data Structures, Algorithms, and modern Web Development. Passionate about building scalable web applications, solving real-world problems, and continuously learning emerging technologies in software engineering and Artificial Intelligence.<br><br>🚀 Technical Skills<br>Programming Languages : C, C++, Javascript<br>Web Technologies: HTML, CSS, React.js, Node.js, Express.js<br>Databases : PostgreSQL, MySQL<br>Developer Tools & Platforms: Git, GitHub, VS Code, Postman<br>Core Concepts: Computer Networks, DBMS, OOP, Data Structures & Algorithms, Operating Systems
 
 <!--
 **karthik28-hash/karthik28-hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
